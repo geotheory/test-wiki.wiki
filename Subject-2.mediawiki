@@ -1,2 +1,2 @@
 
-[[S1|Subject 1]]
+[[Subject 1|S1]]
